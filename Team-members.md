@@ -1,0 +1,1 @@
+This is an introduction area where each project member can add some information about his/her background and contact details
